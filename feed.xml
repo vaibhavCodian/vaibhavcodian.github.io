@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Vaibhav Shukla — Cloud Architecture &amp; Systems Engineering Journal</title>
+    <link>https://vaibhavcodian.github.io/blog/</link>
+    <description>Deep-dive technical writing on GCP Cloud Foundations, Disaster Recovery (DR/BCP), Split-Brain prevention, Terraform Landing Zones, Kubernetes, and Forward-Deployed Platform Engineering.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 25 Dec 2026 20:30:00 +0530</lastBuildDate>
+    <atom:link href="https://vaibhavcodian.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Enterprise AI Trap: Why "Integrating AI" Fails, and How Real Teams Build in the Software Singularity</title>
+      <link>https://vaibhavcodian.github.io/blog/the-enterprise-ai-trap-building-in-the-software-singularity.html</link>
+      <guid isPermaLink="true">https://vaibhavcodian.github.io/blog/the-enterprise-ai-trap-building-in-the-software-singularity.html</guid>
+      <pubDate>Fri, 25 Dec 2026 20:30:00 +0530</pubDate>
+      <author>vaibhavshukla.try@gmail.com (Vaibhav Shukla)</author>
+      <category>Software Singularity</category>
+      <category>AI Platform Infrastructure</category>
+      <category>Developer Velocity</category>
+      <category>Forward-Deployed Engineering</category>
+      <description>Why bolting AI chatbots onto legacy monoliths and over-engineering complex Agent Development Kits (ADKs) is modern technical debt. Exploring Boris Cherny's Software Singularity thesis, the death of 6-month roadmaps, and how forward-deployed platform engineers build when code costs zero.</description>
+    </item>
+    <item>
+      <title>Architecting Cloud Disaster Recovery at Scale: Solving Split-Brain, Stateful Failover, and Deterministic Failback on GCP</title>
+      <link>https://vaibhavcodian.github.io/blog/architecting-zero-split-brain-cloud-disaster-recovery.html</link>
+      <guid isPermaLink="true">https://vaibhavcodian.github.io/blog/architecting-zero-split-brain-cloud-disaster-recovery.html</guid>
+      <pubDate>Thu, 25 Jun 2026 12:00:00 +0530</pubDate>
+      <author>vaibhavshukla.try@gmail.com (Vaibhav Shukla)</author>
+      <category>Disaster Recovery</category>
+      <category>GCP Architecture</category>
+      <category>Distributed Systems</category>
+      <description>A production engineering guide to designing BC/DR on Google Cloud Platform: eliminating split-brain writes with fencing tokens and quorum, configuring Bigtable, BigQuery MDR, Memorystore, GCS, PSC, and Cloud Composer failover, automating compliance validation, and executing deterministic failback.</description>
+    </item>
+    <item>
+      <title>The Quiet Pitch of Production: Notes from a Forward-Deployed Cloud Architect in India</title>
+      <link>https://vaibhavcodian.github.io/blog/anatomy-of-a-forward-deployed-cloud-engineer.html</link>
+      <guid isPermaLink="true">https://vaibhavcodian.github.io/blog/anatomy-of-a-forward-deployed-cloud-engineer.html</guid>
+      <pubDate>Thu, 25 Dec 2025 10:00:00 +0530</pubDate>
+      <author>vaibhavshukla.try@gmail.com (Vaibhav Shukla)</author>
+      <category>Cloud Architecture</category>
+      <category>Platform Engineering</category>
+      <category>Landing Zones</category>
+      <description>Field notes on bridging boardroom architecture reviews and production Terraform code in Pune and Mumbai—designing GCP Landing Zones (CFT/CFF), cross-architecture AWS Graviton to GCP Axion migrations, and AST-based DR compliance engines.</description>
+    </item>
+    <item>
+      <title>From Punch Cards to Pods: The History of Virtualization</title>
+      <link>https://vaibhavcodian.github.io/blog/from-punch-cards-to-pods-history-of-virtualization.html</link>
+      <guid isPermaLink="true">https://vaibhavcodian.github.io/blog/from-punch-cards-to-pods-history-of-virtualization.html</guid>
+      <pubDate>Sat, 14 Jun 2025 11:00:00 +0530</pubDate>
+      <author>vaibhavshukla.try@gmail.com (Vaibhav Shukla)</author>
+      <category>Virtualization</category>
+      <category>Systems History</category>
+      <category>VirtIO</category>
+      <category>Kubernetes &amp; GKE</category>
+      <description>How computing evolved from 1890s mechanical tabulators and idle IBM mainframes to VMware binary translation, VirtIO shared-memory ring buffers, SAN/VMFS clustering, Linux cgroups, Google Borg, Kubernetes, and GKE.</description>
+    </item>
+  </channel>
+</rss>
